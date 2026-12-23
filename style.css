@@ -29,3 +29,7 @@ article.post li { margin: 8px 0; }
 .site-footer { border-top: 1px solid #26262e; margin-top: 48px; padding: 24px 0 40px; color: #8a8a99; font-size: 14px; }
 .back { display: inline-block; margin: 24px 0 0; color: #8a8a99; }
 @media (max-width: 560px) { .hero h1 { font-size: 26px; } }
+
+.related-reading { border-top: 1px solid #26262e; margin-top: 36px; padding-top: 8px; }
+.related-reading ul { padding-left: 22px; }
+.related-reading li { margin: 8px 0; }
